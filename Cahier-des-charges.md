@@ -13,3 +13,4 @@ Bienvenue sur la page du cahier des charges de Kaboom.
 * Mode en ligne de type coopération
 * Scoring mondial
 * IA boss
+* Plusieurs niveaux
