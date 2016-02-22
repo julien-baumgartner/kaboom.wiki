@@ -9,3 +9,7 @@ Bienvenue sur la page du cahier des charges de Kaboom.
 * Système de scoring local 
 
 ## Nice to have
+
+* Mode en ligne de type coopération
+* Scoring mondial
+* IA boss
